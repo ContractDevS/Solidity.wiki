@@ -22,4 +22,5 @@
          * Вы можете проверить, работает ли Remix, запустив Remix
          sudo remix-ide
          * Вы можете закрыть его, введя CTRL-C.
-### 
+### 3. Настройка Node.js
+      1. Скачиваем Node.js [https://nodejs.org/ru/]
