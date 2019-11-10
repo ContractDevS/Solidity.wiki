@@ -57,8 +57,10 @@
 ### Запуск ноды.
       * Для удобства запуска Ноды мы создаем .bat файл 
       * .bat файл мы заполняем так:
-        geth --network id (id сети) --datadir "Путь где будет хранится блок" --keystore "Путь до аккаунтов" --port (номер порта) --rpc --rpc port (номер порта rpc сервера) --rpcaddr "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console 
-@pause
+ geth --network id (id сети) --datadir "Путь где будет хранится блок" --keystore "Путь до аккаунтов" --port (номер порта) 
+ --rpc --rpc port (номер порта rpc сервера) --rpcaddr "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, 
+ debug, personal" --allow-insecure-unlock console 
+ @pause
       8. получение доступа к Ноде 
        geth attach "http:\\ip-адрес rpc сервера : порт rpc сервера"
              * Осуществляем проверку с помощью 
