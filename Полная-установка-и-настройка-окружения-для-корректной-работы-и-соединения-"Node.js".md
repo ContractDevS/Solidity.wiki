@@ -22,5 +22,6 @@
          * Вы можете проверить, работает ли Remix, запустив Remix
          sudo remix-ide
          * Вы можете закрыть его, введя CTRL-C.
-### 3. Настройка Node.js
-      1. Скачиваем Node.js [https://nodejs.org/ru/]
+### 3. Настройка Node.js и Geth 
+      1. Скачиваем Node.js 12.13.0 LTS на оба ПК [https://nodejs.org/ru/]
+      2. Скачиваем Geth & Tools 1.9.7 x64 [https://geth.ethereum.org/downloads/]
