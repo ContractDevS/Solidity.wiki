@@ -54,7 +54,7 @@
               geth init "Полный путь к genesis блоку с указанием самого файла" --datadir "C://chaindata"
               Для второго ПК указываем сетевой путь
               geth init "Полный путь к genesis блоку с указанием самого файла" --datadir "//201-1/chaindata"
-### Запуск ноды.
+### 4. Запуск ноды.
       * Для удобства запуска Ноды мы создаем .bat файл 
       * .bat файл мы заполняем так:
        geth --networkid 1488 --datadir C:\qwert2 --keystore C:\keystore --port 9999 --rpc -rpcport 7777 --rpcaddr 
