@@ -57,8 +57,10 @@
 ### Запуск ноды.
       * Для удобства запуска Ноды мы создаем .bat файл 
       * .bat файл мы заполняем так:
-         `geth --networkid 1488 --datadir C:\qwert2 --keystore C:\keystore --port 9999 --rpc -rpcport 7777 --rpcaddr "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console
-@pause`
+       geth --networkid 1488 --datadir C:\qwert2 --keystore C:\keystore --port 9999 --rpc -rpcport 7777 --rpcaddr 
+       "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console
+       @pause
+
        1. получение доступа к Ноде 
         geth attach "http:\\ip-адрес rpc сервера : порт rpc сервера"
               * Осуществляем проверку с помощью 
