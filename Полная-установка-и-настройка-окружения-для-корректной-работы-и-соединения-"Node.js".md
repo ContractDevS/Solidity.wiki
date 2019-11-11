@@ -28,10 +28,10 @@
           3. Открываем ПАПКУ С САЙТОМ, ГДЕ ХРАНИТСЯ HTML, JS, CSS ФАЙЛЫ, САЙТ ВАШ, ИНТЕРФЕЙС К КОНТРАКТУ, в проводнике 
           (ХРАНИТСЯ МОЖЕТ ГДЕ УГОДНО), нажимаете Shift + ПКМ и нажимает открыть командную строку в этой папке
           4. Set-ExecutionPolicy RemoteSigned -Scope Process
-          5. Вводим команду http-server -> 
+          5. Вводим команду http-server  
           6. К полученному адресу добавляем название HTML файла ПРИМЕР: http://192.168.31.110:8080/index
 <a href="https://ibb.co/rms4nK7"><img src="https://i.ibb.co/80c6FnK/Screenshot-490.png" alt="Screenshot-490" border="0"></a>                                                    
-          https://yadi.sk/d/tjIR4ZDQKYiRGg
+       
 ### 3. Настройка Node.js и Geth 
       1. Скачиваем Node.js 12.13.0 LTS на оба ПК [https://nodejs.org/ru/]
       2. Скачиваем Geth & Tools 1.9.7 x64 на оба ПК [https://geth.ethereum.org/downloads/]
@@ -71,7 +71,7 @@
        "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console
        @pause
 
-       1. получение доступа к Ноде 
+       1. получение доступа к Ноде [https://yadi.sk/d/tjIR4ZDQKYiRGg]
         geth attach "http:\\ip-адрес rpc сервера : порт rpc сервера"
               * Осуществляем проверку с помощью 
                   admin.node.info
