@@ -31,7 +31,7 @@
           5. Вводим команду http-server -> 
           6. К полученному адресу добавляем название HTML файла ПРИМЕР: http://192.168.31.110:8080/index
 <a href="https://ibb.co/rms4nK7"><img src="https://i.ibb.co/80c6FnK/Screenshot-490.png" alt="Screenshot-490" border="0"></a>                                                    
-
+          https://yadi.sk/d/tjIR4ZDQKYiRGg
 ### 3. Настройка Node.js и Geth 
       1. Скачиваем Node.js 12.13.0 LTS на оба ПК [https://nodejs.org/ru/]
       2. Скачиваем Geth & Tools 1.9.7 x64 на оба ПК [https://geth.ethereum.org/downloads/]
