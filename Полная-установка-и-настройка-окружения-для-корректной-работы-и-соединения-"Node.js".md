@@ -27,7 +27,7 @@
           2. Открыли консоль и установили модуль http-server (npm install http-server - g)
           3. Открываем ПАПКУ С САЙТОМ, ГДЕ ХРАНИТСЯ HTML, JS, CSS ФАЙЛЫ, САЙТ ВАШ, ИНТЕРФЕЙС К КОНТРАКТУ, в проводнике 
           (ХРАНИТСЯ МОЖЕТ ГДЕ УГОДНО), нажимаете Shift + ПКМ и нажимает открыть командную строку в этой папке
-          4.Set-ExecutionPolicy RemoteSigned -Scope Process
+          4. Set-ExecutionPolicy RemoteSigned -Scope Process
           5. Вводим команду http-server -> 
           6. К полученному адресу добавляем название HTML файла ПРИМЕР: http://192.168.31.110:8080/index
 <a href="https://ibb.co/rms4nK7"><img src="https://i.ibb.co/80c6FnK/Screenshot-490.png" alt="Screenshot-490" border="0"></a>                                                    
