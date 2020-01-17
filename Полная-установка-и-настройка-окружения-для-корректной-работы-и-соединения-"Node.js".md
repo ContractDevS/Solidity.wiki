@@ -71,7 +71,7 @@
        "0.0.0.0" --rpccorsdomain * --rpcapi "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console
        @pause
 
-       1. получение доступа к Ноде [https://yadi.sk/d/tjIR4ZDQKYiRGg]
+       1. получение доступа к Ноде [https://yadi.sk/d/b3rZ9whmT128GA]
         geth attach "http:\\ip-адрес rpc сервера : порт rpc сервера"
               * Осуществляем проверку с помощью 
                   admin.node.info
