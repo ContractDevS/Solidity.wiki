@@ -40,7 +40,7 @@
       5. Создаем новые аккаунты с помощью Geth
          geth account new --keystore "C://keystore"
          Для другого ПК обращаемся по сетевому адресу 
-         geth account new --keystore "//201-1/keysore"
+         geth account new --keystore "\\201-1\keysore"
       6. Генерируем "genesis" блок с помощью puppeth.exe
            1. Указываем название сети на ваш вкус
            2. Жмем "2" - Configure new genesis
