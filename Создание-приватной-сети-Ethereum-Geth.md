@@ -3,7 +3,7 @@
 
 2. Распаковываем архив и запоминаем путь до распакованной папки.
 
-3. Скачиваем Remix-IDE, на сайте выбираем Remix-IDE-Setup-1.0.8.exe
+3. Скачиваем Remix-IDE, на сайте выбираем Remix-IDE-Setup-1.0.8.exe 
  https://github.com/ethereum/remix-desktop/releases
 
 3. Добавляем Geth & Toos в переменные среда Windows
