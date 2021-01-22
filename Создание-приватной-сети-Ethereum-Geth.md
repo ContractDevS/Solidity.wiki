@@ -22,5 +22,16 @@ https://nodejs.org/ru/
 
 9. Инициализация?????????????????????????
 
-10. Для нашего удобства, чтоб всегда не вводить длинные строки кода создадим .bat файл, создаём текстовой документ в удобном для вас месте, делаем это изначально на главном компьютере -> Заполняем наш файл: `geth --networkid (ID вашей сети указанно в puppeth.exe) --datadir C:\node1 --keystore C:\keystore --http --http.addr "127.0.0.1"  --http.corsdomain * --http.api "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console @pause`
+10. Для нашего удобства, чтоб всегда не вводить длинные строки кода создадим .bat файл, создаём текстовой документ в удобном для вас месте, делаем это изначально на главном компьютере -> Заполняем наш файл: `geth --networkid (ID вашей сети указанно в puppeth.exe) --datadir C:\node1 --keystore C:\keystore --http --http.addr "127.0.0.1"  --http.corsdomain * --http.api "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console @pause` Сохраняем файл "Сохранить как" и меняем ему формат файла на ".bat"
 
+11. Запускаем наш .bat файл -> Пытаемся найти похожую строчку `INFO [01-22|10:49:22.224] Started P2P networking                   self=enode://3ad8acbf8b6b44e9d7e8d7395433ff7c575b6ca20b17645e00b738f400300a74172d4f03b87354c8d0dd54f64ada3b26e8e3de092bc6d30d6f4489dbee810080@127.0.0.1:30303` нужно скопировать чему равно значение "self", а конкретно `enode://3ad8acbf8b6b44e9d7e8d7395433ff7c575b6ca20b17645e00b738f400300a74172d4f03b87354c8d0dd54f64ada3b26e8e3de092bc6d30d6f4489dbee810080@127.0.0.1:30303`  Либо в открывшейся консоли ввести "admin.nodeInfo" там это подписано как "enode". Нужно редактировать enode, ПРИМЕР: у данной enode в конце после символа "@" по умолчанию указан не нужный ip-адрес, его нужно сменить на свой действительный, его можно узнать, если ввести в "Командную строку" `ipconfig`, ip-адрес компьютера указан как "IPv4-адрес. . . . . . . . . . . . : 10.1.202.7" (IP у всех разный) -> После этого заменяем не нужный IP-адрес на наш. Итог как должно быть: `enode://3ad8acbf8b6b44e9d7e8d7395433ff7c575b6ca20b17645e00b738f400300a74172d4f03b87354c8d0dd54f64ada3b26e8e3de092bc6d30d6f4489dbee810080@10.1.202.7:30303`
+
+12. Создаем второй .bat файл на втором компьютере, заполняем его заменяя ID сети, оно должно совпадать с первым .bat файлом
+* --port 8888 -> Можно поставить любой порт
+* --nat extip:10.1.202.7 -> Указываем IP-адрес первого компьютера
+* Вот тут нам и понадобиться скопированный и отредактированный адрес enode 
+Заполняем .bat файл и заменяем его:  
+`geth --networkid 12345 --datadir C:\node2 --keystore C:\keystore --port 8888 --http  --nat extip:10.1.202.7 --http.api "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock  --identity="n2" --bootnodes "enode://3ad8acbf8b6b44e9d7e8d7395433ff7c575b6ca20b17645e00b738f400300a74172d4f03b87354c8d0dd54f64ada3b26e8e3de092bc6d30d6f4489dbee810080@10.1.202.7:30303" --http.corsdomain * console
+@pause`
+
+13. Проверка на правильность заполнения .bat файлов, запускаем файлы 
