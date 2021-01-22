@@ -22,4 +22,5 @@ https://nodejs.org/ru/
 
 9. Инициализация?????????????????????????
 
-10. 
+10. Для нашего удобства, чтоб всегда не вводить длинные строки кода создадим .bat файл, создаём текстовой документ в удобном для вас месте, делаем это изначально на главном компьютере -> Заполняем наш файл: `geth --networkid (ID вашей сети указанно в puppeth.exe) --datadir C:\node1 --keystore C:\keystore --http --http.addr "127.0.0.1"  --http.corsdomain * --http.api "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock console @pause`
+
