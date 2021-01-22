@@ -34,4 +34,6 @@ https://nodejs.org/ru/
 `geth --networkid 12345 --datadir C:\node2 --keystore C:\keystore --port 8888 --http  --nat extip:10.1.202.7 --http.api "eth, web3,net, admin, miner, debug, personal" --allow-insecure-unlock  --identity="n2" --bootnodes "enode://3ad8acbf8b6b44e9d7e8d7395433ff7c575b6ca20b17645e00b738f400300a74172d4f03b87354c8d0dd54f64ada3b26e8e3de092bc6d30d6f4489dbee810080@10.1.202.7:30303" --http.corsdomain * console
 @pause`
 
-13. Проверка на правильность заполнения .bat файлов, запускаем файлы 
+13. Проверка на правильность заполнения .bat файлов, запускаем файлы и проверяем установилось ли соединение, вводим admin.peers там должна вывестись информация о peers, так же можно запустить на любой из ноде майнер эфириума -> `miner.start()` от первой консоли будет во второй будет выводиться информация, чтоб остановить майнер нужно прописать `miner.stop()` 
+
+14. Запускаем Solidity-IDE, пишем контракт, запускам контракт на нашей geth сети, выполняем 
